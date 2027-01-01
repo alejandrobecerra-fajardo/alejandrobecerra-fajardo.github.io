@@ -8,6 +8,8 @@
 <style>
 :root{--navy:#173b57;--accent:#25668e;--ink:#24313b;--muted:#536675;--line:#dce4e8;--paper:#fff;--pale:#edf3f7}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid #9dbdd1;outline-offset:4px}header{position:sticky;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);z-index:2}.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 32px}.brand{font-size:16px;font-weight:650;color:var(--navy);text-decoration:none}.nav nav{display:flex;gap:24px;flex-wrap:wrap}.nav nav a{font-size:14px;text-decoration:none;font-weight:550;color:var(--muted)}.nav nav a:hover{color:var(--accent);text-decoration:underline}.shell{max-width:1100px;margin:auto;padding:64px 32px 48px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px}.profile{align-self:start;border-top:3px solid var(--navy);padding-top:24px}.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:24px;border-radius:3px}.profile h2{font-size:21px;line-height:1.25;margin:0 0 10px;color:var(--navy);font-weight:650}.profile p{margin:0 0 18px;font-size:14px;color:var(--muted)}.email{font-size:13px;overflow-wrap:anywhere}.profile .degree{color:var(--ink);font-weight:550}h1,h2,h3{color:var(--navy);line-height:1.22}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500}h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.035em;margin:0 0 22px}h2{font-size:29px;margin:0 0 22px}h3{font-size:19px;margin:0 0 9px;font-weight:650}p{margin:0 0 16px}.lead{font-size:19px;line-height:1.65}section{padding:0 0 37px;margin:0 0 37px;border-bottom:1px solid var(--line)}section:last-child{border-bottom:0}.paper{background:var(--pale);border-left:3px solid var(--accent);padding:26px 28px;margin-top:20px}.paper h3{font-size:23px}.descriptor{color:var(--muted);font-size:13px;margin-bottom:13px}.paper p{font-size:15px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px}.button{display:inline-flex;align-items:center;text-decoration:none;border:1px solid var(--navy);border-radius:3px;padding:7px 14px;font-size:14px;font-weight:550;color:var(--navy)}.button.primary{background:var(--navy);color:white}.button:hover{background:#dce8ee;color:var(--navy)}.button.primary:hover{background:#25668e;color:white}.work{padding:20px 0;border-bottom:1px solid var(--line)}.work:last-child{border-bottom:0;padding-bottom:0}.work h3{font-size:18px}.work p{color:var(--muted);font-size:14px}.teaching-list{padding-left:21px;margin:0}.teaching-list li{padding:4px 0}footer{border-top:1px solid var(--line);max-width:1036px;margin:0 auto;padding:20px 0 32px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}[hidden]{display:none!important}@media(max-width:800px){.shell{grid-template-columns:1fr;gap:32px;padding:32px 22px}.profile{display:grid;grid-template-columns:1fr;max-width:440px}.portrait{max-width:180px}.nav{padding:14px 22px;align-items:flex-start;flex-direction:column;gap:9px}.nav nav{gap:16px}.paper{padding:20px}.lead{font-size:17px}footer{margin:0 22px}.shell section{padding-bottom:26px;margin-bottom:26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.abstract summary{cursor:pointer;color:var(--accent);font-size:14px;font-weight:600;width:fit-content}.abstract summary:focus-visible{outline:3px solid #9dbdd1;outline-offset:4px}.abstract p{margin:12px 0 0;color:var(--ink);font-size:15px;line-height:1.75}
+.job-market{color:var(--navy);font-weight:700}
 </style>
 </head>
 <body>
@@ -27,6 +29,7 @@
 <h1>Welcome.</h1>
 <p class="lead">I am a PhD candidate in Finance at Toulouse School of Management, Université Toulouse Capitole. My research examines financial intermediation, household finance, consumer credit, and financial inclusion.</p>
 <p>I am particularly interested in how financial institutions use alternative information and institutional arrangements to improve credit allocation and repayment outcomes.</p>
+<p class="job-market">I am on the 2026–2027 academic job market.</p>
 </section>
 <section id="research">
 <h2>Research</h2>
@@ -38,13 +41,15 @@
 <div class="actions"><a class="button primary" id="paper-request" href="mailto:alejandro.becerra-fajardo@tsm-education.fr?subject=Job%20Market%20Paper%20request">Request the paper</a><a class="button primary" data-file="files/Job_Market_Paper.pdf" href="files/Job_Market_Paper.pdf" hidden>Paper (PDF)</a><a class="button" data-file="files/AFA_2027_Poster.pdf" href="files/AFA_2027_Poster.pdf" hidden>AFA poster (PDF)</a></div>
 </article>
 <h3 style="margin-top:28px">Research in progress</h3>
-<article class="work">
-<h3>Interest Rate Caps, Climate Shocks, and Credit Allocation</h3>
-<p>With Carlos Nuñez and Keller Martínez Solís.</p>
+<article class="paper">
+<h3>Interest Rate Caps, Climate Shocks and Credit Allocation</h3>
+<p>With Carlos Nuñez (Chapman University) and Keller Martínez-Solís (ESSCA School of Management).</p>
+<p>We study how binding interest-rate ceilings shape banks’ responses to borrower risk. Exploiting a Colombian reform that tightened the rural microcredit ceiling, we find that high-risk rural applicants become 6.9 percentage points less likely to receive credit, while lending rates become increasingly concentrated near the regulatory ceiling. Under full implementation, a one-standard-deviation increase in drought severity is associated with a 6.8-percentage-point differential reduction in approval among high-risk rural applicants, without systematic pricing adjustments. National origination data confirm that the pricing constraint extends beyond the main institution. Our findings show how binding interest-rate ceilings shift banks’ responses to borrower risk from loan pricing toward credit allocation.</p>
+<div class="actions"><a class="button primary" href="files/Interest_Rate_Caps_Climate_Shocks.pdf">Paper (PDF)</a></div>
 </article>
-<article class="work">
+<article class="paper">
 <h3>Fraud, Resolution, and Financial Participation</h3>
-<p>Research on consumer finance, fraud and financial participation.</p>
+<p>This project investigates how experiences of financial fraud and subsequent dispute resolution shape consumers’ financial participation, repayment behavior, and engagement with formal financial institutions. I use administrative data from a large Colombian bank, DaviBank (formerly Scotiabank in Colombia).</p>
 </article>
 </section>
 <section id="teaching">
